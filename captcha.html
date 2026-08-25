@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تأیید امنیتی</title>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+    <style>
+        body {
+            font-family: Tahoma, 'Segoe UI', sans-serif;
+            background: #F5F7FA;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 5px;
+            margin: 0;
+        }
+        .card {
+            background: #FFFFFF;
+            border-radius: 12px;
+            padding: 10px;
+            max-width: 300px;
+            width: 100%;
+            text-align: center;
+            border: 2px solid #D4AF37;
+        }
+        .row {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        h2 {
+            color: #6B21A8;
+            margin: 0;
+            font-size: 14px;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="row">
+            <h2>تأیید امنیتی</h2>
+            <div class="cf-turnstile" data-size="compact" data-sitekey="0x4AAAAAAEb_W9KDuh-FoXfi"></div>
+        </div>
+    </div>
+</body>
+</html>
