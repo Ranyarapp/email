@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CAPTCHA</title>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: #f7f7f7;
+      color: #111;
+      direction: rtl;
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 360px;
+      padding: 24px;
+      text-align: center;
+    }
+    .box {
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 16px;
+      border-radius: 8px;
+    }
+    #status {
+      margin-top: 12px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="box">
+      <div class="cf-turnstile"
+           data-sitekey="0x4AAAAAAEb_W9KDuh-FoXfi"
+           data-size="compact"
+           data-callback="onCaptchaSuccess"
+           data-expired-callback="onCaptchaExpired"
+           data-error-callback="onCaptchaError"></div>
+      <div id="status">لطفاً CAPTCHA را تکمیل کنید.</div>
+    </div>
+  </div>
+
+  <script>
+    function sendToApp(message) {
+      document.getElementById('status').innerText = message;
+
+      if (window.CaptchaBridge && window.CaptchaBridge.onToken) {
+        window.CaptchaBridge.onToken(message);
+      }
+    }
+
+    function onCaptchaSuccess(token) {
+      sendToApp("TOKEN:" + token);
+    }
+
+    function onCaptchaExpired() {
+      sendToApp("ERROR:CAPTCHA_EXPIRED");
+    }
+
+    function onCaptchaError() {
+      sendToApp("ERROR:CAPTCHA_FAILED");
+    }
+  </script>
+</body>
+</html>
