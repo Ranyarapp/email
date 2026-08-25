@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تأیید ایمیل - رانیار</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Tahoma, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #F5F7FA 0%, #F3E8FF 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 40px 30px;
+            max-width: 480px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(107, 33, 168, 0.1);
+            border: 2px solid #D4AF37;
+        }
+
+        .icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #6B21A8;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #6B7280;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            color: #6B21A8;
+            font-weight: bold;
+        }
+
+        .button {
+            display: inline-block;
+            background: #6B21A8;
+            color: #FFFFFF;
+            text-decoration: none;
+            padding: 14px 30px;
+            border-radius: 12px;
+            font-size: 16px;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .button:hover {
+            background: #7C3AED;
+        }
+
+        .footer {
+            margin-top: 25px;
+            color: #9CA3AF;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="icon">✅</div>
+        <h1>ایمیل شما تأیید شد</h1>
+        <p>
+            حساب کاربری شما با موفقیت تأیید شد.
+            <br>
+            حالا می‌توانید به برنامه <span class="highlight">رانیار</span> برگردید و وارد شوید.
+        </p>
+        <p>
+            برنامه را باز کنید و با شماره موبایل و رمز عبور خود وارد شوید.
+        </p>
+        
+        <a href="ranyar://auth/callback" class="button">بازگشت به برنامه رانیار</a>
+        
+        <p class="footer">
+            اگر برنامه باز نشد، آن را به صورت دستی باز کنید.
+        </p>
+    </div>
+</body>
+</html>
